@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="hero">
+    <h1>{{ personal.name }}</h1>
+    <p class="title">{{ personal.title }}</p>
+    <p>{{ personal.bio }}</p>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      {% for p in projects %}
+      <article class="card">
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description }}</p>
+        <a href="{{ p.link }}">View</a>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Rapid COVID-19 Diagnosis from Portable Chest X-rays via Texture-Based Classification</h2>
+<p><strong>Description:</strong> A texture-based COVID-19 diagnosis model using portable chest X-ray images, extracting GLCM, LBP, and statistical features for accurate classification with machine learning algorithms.</p>
+
+<h3>Features</h3>
+<ul>
+  <li>Automated detection of COVID-19 from X-ray images.</li>
+  <li>Extraction of texture features (GLCM, LBP) for better accuracy.</li>
+  <li>Lightweight model optimized for portable devices.</li>
+  <li>Supports quick diagnosis in remote or resource-limited areas.</li>
+</ul>
+
+<h3>Tech Stack</h3>
+<ul>
+  <li>Python</li>
+  <li>scikit-learn</li>
+  <li>OpenCV</li>
+  <li>NumPy / Pandas</li>
+  <li>Flask for web integration</li>
+</ul>
+
+<p><a href="https://github.com/yourusername/covid19-xray-diagnosis" target="_blank">View Source Code on GitHub</a></p>
+<p><a href="{{ url_for('index') }}">← Back to Home</a></p>
+{% endblock %}
